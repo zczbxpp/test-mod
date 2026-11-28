@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{B914F5D9-A173-48DF-8B0C-21A8F2343BC8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>bking</RootNamespace>
+    <AssemblyName>bking</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\il2cppdumper\DummyDll\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\janoxd\EpicSecure_Data\Games\Hurtworld\HurtworldClient_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="uLink">
+      <HintPath>..\..\janoxd\EpicSecure_Data\Games\Hurtworld\HurtworldClient_Data\Managed\uLink.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>..\..\janoxd\EpicSecure_Data\Games\Hurtworld\HurtworldClient_Data\Managed\UnityEngine.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-Module-{5F72F038-F12D-4189-8E83-A11266624480}.cs" />
+    <Compile Include="AimBotSettings.cs" />
+    <Compile Include="BaseSettings.cs" />
+    <Compile Include="Drawing.cs" />
+    <Compile Include="Espcore.cs" />
+    <Compile Include="EspSettings.cs" />
+    <Compile Include="Extensions\AimExtensions.cs" />
+    <Compile Include="Extensions\PlayerExtensions.cs" />
+    <Compile Include="FMnkt3VQOJDMTskJSE\yfXWvELOvL2o2L8Cui.cs" />
+    <Compile Include="ItemCode.cs" />
+    <Compile Include="Menu.cs" />
+    <Compile Include="ofhgb8wUi93EYmfKfP\LcAodKdqLe9Pg8dqXc.cs" />
+    <Compile Include="oiq900eu8uq.cs" />
+    <Compile Include="PlacementTool.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RefExt.cs" />
+    <Compile Include="RemovalTool.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Thread\camera_movement.cs" />
+    <Compile Include="VBysvQJCRNZTkKT8PW\rDlxLn7aN7qFyA02Z7.cs" />
+    <Compile Include="vCgfQjabPBIZY5uVOY\esDNATGnZXWZfVv5Om.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="aR3nbf8dQp2feLmk31.lSfgApatkdxsVcGcrktoFd.resources" />
+    <EmbeddedResource Include="FDtD6CM7lW0emtZuxG.opmEehY9dQsUVMymwj" />
+    <EmbeddedResource Include="g.resources" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
